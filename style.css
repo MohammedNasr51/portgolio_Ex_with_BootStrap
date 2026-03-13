@@ -1,0 +1,584 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif  ;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.navbar {
+    padding: 20px 0;
+    margin-bottom: 60px;
+}
+.navbar-dark {
+    background-color: #1B1B1B;
+}
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.7);
+    margin-right: 30px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #ffffff;
+}
+
+.social-icons .nav-link {
+    margin-right: 15px;
+    font-size: 18px;
+}
+
+.hero-content {
+    padding: 60px 0;
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.hero-text {
+    font-size: 16px;
+    margin-bottom: 40px;
+    line-height: 1.8;
+    width: min(500px,100%);
+}
+
+.btn-cta {
+    background-color: #3F8E00;
+    width: 50%;
+    border: none;
+    padding: 20px 35px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: all 0.3s;
+    box-shadow: 0 8px 30px #3F8E0080 ;
+}
+
+.btn-cta:hover {
+    background-color: #3F8E00;
+    transform: translateY(-2px);
+}
+
+.btn-cta i {
+    margin-left: 8px;
+    font-size: 14px;
+}
+
+
+.hero-image {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+.hero-image:hover {
+    transform: scale(1.05);
+    box-shadow: 8px 8px 30px #3F8E0080 ;
+}
+
+/* Worked With Section */
+.worked-with {
+    margin-top: 100px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.worked-with-text {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.company-logo {
+    max-width: 100px;
+    height: 40px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    opacity: 0.5;
+    transition: opacity 0.3s;
+}
+
+.company-logo:hover {
+    opacity: 0.8;
+}
+.border-secondary{
+    border-color: #1B1B1B !important;
+}
+/* Case Studies Section */
+.case-studies-section {
+    background-color: #ffffff;
+    padding: 100px 0;
+}
+
+.section-title {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.section-subtitle {
+    color: #999;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.case-study-item {
+    margin-bottom: 80px !important;
+}
+
+.badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.badge-fintech {
+    background-color: #fff3e0;
+    color: #ff9800;
+}
+
+.badge-edtech {
+    background-color: #e3f2fd;
+    color: #2196f3;
+}
+
+.badge-pharma {
+    background-color: #e8f5e9;
+    color: #4caf50;
+}
+
+.case-study-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.case-study-text {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn-case-study {
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.btn-fintech {
+    background-color: #ff9800;
+        box-shadow: 0 8px 30px #ff980080 ;
+}
+
+.btn-fintech:hover {
+    background-color: #f57c00;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-edtech {
+    background-color: #000AFF;
+    box-shadow: 0 8px 30px #000AFF80 ;
+}
+
+.btn-edtech:hover {
+    background-color: #0000cc;
+    box-shadow: 0 8px 30px #0000cc80 ;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-pharma {
+    background-color: #2AB090;
+    box-shadow: 0 8px 30px #2AB09080 ;
+}
+
+.btn-pharma:hover {
+    background-color: #259d7d;
+    box-shadow: 0 8px 30px #259d7d80 ;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-case-study i {
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+.case-study-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    padding: 100px 0;
+}
+
+.testimonials-section .section-title {
+    color: #ffffff;
+}
+
+.testimonial-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 35px;
+    height: 100%;
+    transition: all 0.3s;
+    position:relative;
+}
+
+.testimonial-card:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    transform: translateY(-5px);
+}
+
+.quote-icon {
+    font-size: 32px;
+    color: rgba(255, 255, 255, 0.3);
+    margin-bottom: 20px;
+    position:absolute;
+    top:-25px
+}
+
+.testimonial-text {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.client-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.client-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.client-name {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.small-avatars {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 30px;
+}
+
+.small-avatars img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #0a0a0a;
+}
+
+/* Recent Work Section */
+.recent-work-section {
+    background-color: #f8f8f8;
+    padding: 100px 0;
+}
+.btn-success{
+    background: #3F8E00 !important;
+    box-shadow: 0 8px 30px #3F8E0080 !important;
+}
+.btn-success:hover{
+    background: #3b8101 !important;
+    box-shadow: 0 8px 30px #3b8101 !important;
+}
+.work-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s;
+    height: 100%;
+}
+
+.work-card:hover {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.work-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.work-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 25px 25px 15px;
+    color: #000;
+}
+
+.work-description {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0 25px 25px;
+}
+
+.btn-work {
+    border: none;
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    margin: 0 25px 25px;
+    transition: all 0.3s;
+}
+
+.btn-work:hover {
+    transform: translateY(-2px);
+}
+
+.btn-work i {
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 1;
+}
+
+.carousel-control-prev {
+    left: -80px;
+}
+
+.carousel-control-next {
+    right: -80px;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    padding: 100px 0 0;
+}
+
+.contact-section .section-title {
+    color: #ffffff;
+}
+
+.contact-form {
+    margin-top: 30px;
+}
+
+.contact-form .form-label {
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.contact-form .form-control {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: none;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.contact-form .form-control:focus {
+    background-color: #ffffff;
+    box-shadow: 0 0 0 0.2rem rgba(92, 184, 92, 0.25);
+}
+
+.contact-form textarea.form-control {
+    resize: none;
+}
+
+.btn-submit {
+    background-color: #5cb85c;
+    border: none;
+    padding: 15px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #4cae4c;
+    transform: translateY(-2px);
+}
+
+.btn-submit i {
+    margin-left: 8px;
+    font-size: 14px;
+}
+
+.footer-text {
+    text-align: center;
+    padding: 20px 0;
+    color: rgba(255, 255, 255, 0.5);
+    background: #1B1B1B;
+    font-size: 14px;
+    margin-top: 70px;
+}
+
+.heart {
+    color: #ff4444;
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+    .hero-title {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        width: 300px;
+        height: 300px;
+        margin-top: 40px;
+    }
+
+    .case-study-item {
+        margin-bottom: 60px !important;
+    }
+
+    .case-study-image {
+        margin-bottom: 30px;
+    }
+
+    .section-title {
+        font-size: 36px;
+    }
+
+    .case-study-title {
+        font-size: 28px;
+    }
+
+    .carousel-control-prev {
+        left: -50px;
+    }
+
+    .carousel-control-next {
+        right: -50px;
+    }
+
+    .work-image {
+        height: 250px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        width: 250px;
+        height: 250px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .company-logo {
+        max-width: 80px;
+        height: 30px;
+    }
+    .btn-cta{
+        font-size: 12px;
+        padding: 15px 25px;
+    }
+    .section-title {
+        font-size: 32px;
+    }
+
+    .case-study-title {
+        font-size: 24px;
+    }
+
+    .testimonial-card {
+        padding: 25px;
+        margin-bottom: 20px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        display: none;
+    }
+
+    .work-card {
+        margin-bottom: 20px;
+    }
+
+    .work-image {
+        height: 200px;
+    }
+
+    .work-title {
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap 5.0.2 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero-section pb-5">
+      <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark mt-0 px-4">
+          <div class="container-fluid px-0">
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                  <a class="nav-link active" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#case-studies">Case Studies</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#testimonials">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#recent-work">Recent work</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#contact">Get In Touch</a>
+                </li>
+              </ul>
+              <ul class="navbar-nav social-icons">
+                <li class="nav-item">
+                  <a class="nav-link" href="#"
+                    ><i class="fab fa-linkedin"></i
+                  ></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#"
+                    ><i class="fab fa-behance"></i
+                  ></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#"
+                    ><i class="fab fa-twitter"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Hero Content -->
+        <div
+          class="row align-items-center justify-content-between hero-content"
+        >
+          <div
+            class="col-lg-6 d-flex flex-column justify-content-center align-items-center align-items-lg-start"
+          >
+            <h1 class="hero-title">Mohamed Nasr Elkhoreby</h1>
+            <p class="hero-text text-secondary text-center text-lg-start">
+              I am a passionate software engineer with 3+ years of experience in
+              developing innovative solutions.
+            </p>
+            <a href="#contact" class="btn btn-success btn-cta"
+              >Let's get started <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="col-lg-6 text-center">
+            <div
+              class="d-flex justify-content-center justify-content-lg-end align-items-center"
+            >
+              <img
+                src="assets/my-photo.jpeg"
+                alt="Profile Photo"
+                class="hero-image rounded-circle"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Worked With Section -->
+        <div class="worked-with">
+          <p class="worked-with-text">Worked with</p>
+          <div class="row align-items-center justify-content-center gap-4">
+            <div
+              class="col-6 col-md-2 text-center px-3 py-2 px-lg-5 py-lg-3 border border-secondary rounded"
+            >
+              <img
+                src="https://cdn.worldvectorlogo.com/logos/clickup.svg"
+                alt="ClickUp"
+                class="company-logo"
+              />
+            </div>
+            <div
+              class="col-6 col-md-2 text-center px-3 py-2 px-lg-5 py-lg-3 border border-secondary rounded"
+            >
+              <img
+                src="https://cdn.worldvectorlogo.com/logos/dropbox-1.svg"
+                alt="Dropbox"
+                class="company-logo"
+              />
+            </div>
+            <div
+              class="col-6 col-md-2 text-center px-3 py-2 px-lg-5 py-lg-3 border border-secondary rounded"
+            >
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/8/80/Paychex_logo_%282%29.svg"
+                alt="Paychex"
+                class="company-logo"
+              />
+            </div>
+            <div
+              class="col-6 col-md-2 text-center px-3 py-2 px-lg-5 py-lg-3 border border-secondary rounded"
+            >
+              <img
+                src="./assets/elastic.svg"
+                alt="Elastic"
+                class="company-logo"
+              />
+            </div>
+            <div
+              class="col-6 col-md-2 text-center px-3 py-2 px-lg-5 py-lg-3 border border-secondary rounded"
+            >
+              <img
+                src="https://cdn.worldvectorlogo.com/logos/stripe-4.svg"
+                alt="Stripe"
+                class="company-logo"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="case-studies-section" id="case-studies">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Case Studies</h2>
+          <p class="section-subtitle">
+            Solving over 6 business problems since last 15+ years.<br />
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+
+        <!-- Case Study 1 -->
+        <div class="row align-items-center mb-5 case-study-item gap-4 gap-lg-0">
+          <div class="col-lg-6 order-lg-1">
+            <span class="badge rounded-pill badge-fintech">Fintech</span>
+            <h3 class="case-study-title">Work name here</h3>
+            <p class="case-study-text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna.
+            </p>
+            <a href="#" class="btn btn-case-study btn-fintech"
+              >View case study <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="col-lg-6 order-lg-2 text-center">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop"
+              alt="Case Study 1"
+              class="case-study-image"
+            />
+          </div>
+        </div>
+
+        <!-- Case Study 2 -->
+        <div class="row align-items-center mb-5 case-study-item gap-4 gap-lg-0">
+          <div class="col-lg-6 order-lg-2">
+            <span class="badge rounded-pill badge-edtech">Edtech</span>
+            <h3 class="case-study-title">Work name here</h3>
+            <p class="case-study-text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna.
+            </p>
+            <a href="#" class="btn btn-case-study btn-edtech"
+              >View case study <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="col-lg-6 order-lg-1 text-center">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop"
+              alt="Case Study 2"
+              class="case-study-image"
+            />
+          </div>
+        </div>
+
+        <!-- Case Study 3 -->
+        <div class="row align-items-center mb-5 case-study-item gap-4 gap-lg-0">
+          <div class="col-lg-6 order-lg-1">
+            <span class="badge rounded-pill badge-pharma">Pharma</span>
+            <h3 class="case-study-title">Work name here</h3>
+            <p class="case-study-text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna.
+            </p>
+            <a href="#" class="btn btn-case-study btn-pharma"
+              >View case study <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="col-lg-6 order-lg-2 text-center">
+            <img
+              src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop"
+              alt="Case Study 3"
+              class="case-study-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title text-white">Testimonials</h2>
+          <p class="section-subtitle text-white-50">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do<br />
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Testimonial 1 -->
+          <div class="col-lg-6">
+            <div class="testimonial-card">
+              <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p class="testimonial-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+              <div class="client-info">
+                <img
+                  src="https://randomuser.me/api/portraits/women/44.jpg"
+                  alt="Client"
+                  class="client-avatar"
+                />
+                <span class="client-name">Client Name</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="col-lg-6">
+            <div class="testimonial-card">
+              <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p class="testimonial-text">
+                Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua.
+              </p>
+              <div class="client-info">
+                <img
+                  src="https://randomuser.me/api/portraits/men/32.jpg"
+                  alt="Client"
+                  class="client-avatar"
+                />
+                <span class="client-name">Client Name</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="col-lg-6">
+            <div class="testimonial-card">
+              <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p class="testimonial-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+              <div class="client-info">
+                <img
+                  src="https://randomuser.me/api/portraits/women/65.jpg"
+                  alt="Client"
+                  class="client-avatar"
+                />
+                <span class="client-name">Client Name</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="col-lg-6">
+            <div class="testimonial-card">
+              <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p class="testimonial-text">
+                Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua.
+              </p>
+              <div class="client-info">
+                <img
+                  src="https://randomuser.me/api/portraits/women/68.jpg"
+                  alt="Client"
+                  class="client-avatar"
+                />
+                <span class="client-name">Client Name</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Work Section -->
+    <section class="recent-work-section" id="recent-work">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Recent Work</h2>
+          <p class="section-subtitle">
+            Solving user & business problems since last 15+ years.<br />
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+
+        <!-- Carousel -->
+        <div
+          id="recentWorkCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <div class="col-lg-6">
+                  <div class="work-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=600&h=400&fit=crop"
+                      alt="Work 1"
+                      class="work-image"
+                    />
+                    <h3 class="work-title">Work name here</h3>
+                    <p class="work-description">
+                      Labore et dolore magna aliqua. Sed do eiusmod tempor
+                      incididunt ut labore et dolore magna.
+                    </p>
+                    <a href="#" class="btn btn-success btn-work"
+                      >Know more <i class="fas fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="work-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop"
+                      alt="Work 2"
+                      class="work-image"
+                    />
+                    <h3 class="work-title">Work name here</h3>
+                    <p class="work-description">
+                      Tempor incididunt ut labore et dolore magna aliqua. Sed do
+                      eiusmod tempor incididunt u
+                    </p>
+                    <a href="#" class="btn btn-success btn-work"
+                      >Know more <i class="fas fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-lg-6">
+                  <div class="work-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?w=600&h=400&fit=crop"
+                      alt="Work 3"
+                      class="work-image"
+                    />
+                    <h3 class="work-title">Work name here</h3>
+                    <p class="work-description">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                      sed do eiusmod tempor.
+                    </p>
+                    <a href="#" class="btn btn-success btn-work"
+                      >Know more <i class="fas fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="work-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=600&h=400&fit=crop"
+                      alt="Work 4"
+                      class="work-image"
+                    />
+                    <h3 class="work-title">Work name here</h3>
+                    <p class="work-description">
+                      Sed do eiusmod tempor incididunt ut labore et dolore magna
+                      aliqua.
+                    </p>
+                    <a href="#" class="btn btn-success btn-work"
+                      >Know more <i class="fas fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#recentWorkCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#recentWorkCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get In Touch Section -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title text-white">Get In Touch</h2>
+          <p class="section-subtitle text-white-50">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do<br />
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <form class="contact-form">
+              <div class="mb-4">
+                <label for="email" class="form-label text-white">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="Please enter your email"
+                />
+              </div>
+              <div class="mb-4">
+                <label for="mobile" class="form-label text-white">Mobile</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="mobile"
+                  placeholder="Enter mobile"
+                />
+              </div>
+              <div class="mb-4">
+                <label for="message" class="form-label text-white"
+                  >Message</label
+                >
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="5"
+                  placeholder="Enter your message"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-success btn-submit w-100">
+                Submit <i class="fas fa-arrow-right"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="footer-text">
+        Made with <span class="heart">❤️</span>
+      </footer>
+    </section>
+
+    <!-- Bootstrap 5.0.2 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
